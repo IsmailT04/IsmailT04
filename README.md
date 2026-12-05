@@ -21,6 +21,7 @@ At Revlo AI I joined as one of the first engineers. Revlo makes software for hot
 
 | Project | What it is |
 | :--- | :--- |
+| **[raftkv](https://github.com/IsmailT04/raftkv)** | Raft-replicated, linearizable key-value store in Go, standard library only. Tested under random crashes, partitions and packet loss, with every recorded history checked for linearizability. [Live demo](https://ismailt04.github.io/raftkv/): the whole cluster runs in your browser via WebAssembly. |
 | **[GoKV](https://github.com/IsmailT04/GoKV)** | Embedded key-value store with transactions, built on a copy-on-write B+ tree of 4 KB pages. Many readers alongside one writer, crash-safe by design. |
 | **[GoLB](https://github.com/IsmailT04/GoLB)** | Layer 7 load balancer with round-robin, weighted and least-connections strategies, health checks, a circuit breaker, Redis-backed rate limiting and caching, and Prometheus metrics. |
 | **[Autocomplete](https://github.com/IsmailT04/autocomplete)** | Turkish autocomplete over 1 million real words, comparing a sorted array, a trie and a radix tree, with correct Turkish lowercasing (İ → i, I → ı). |
